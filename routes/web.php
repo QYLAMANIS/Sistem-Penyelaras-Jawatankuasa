@@ -166,13 +166,13 @@ Route::get('/jawatankuasas/{jawatankuasa}/assign', [JawatankuasaController::clas
     ->name('jawatankuasas.assign.index');
 
 Route::post('/jawatankuasas/{jawatankuasa}/assign-store', [JawatankuasaController::class, 'assignStore'])
-    ->name('jawatankuasas.assign.store');
+    ;
 
 Route::put('/jawatankuasas/{jawatankuasa}/assign-update/{staff}', [JawatankuasaController::class, 'assignUpdate'])
-    ->name('jawatankuasas.assign.update');
+    ;
 
 Route::delete('/jawatankuasas/{jawatankuasa}/assign-remove/{staff}', [JawatankuasaController::class, 'assignRemove'])
-    ->name('jawatankuasas.assign.remove');
+    ;
 
 // API route untuk dapatkan staff by jawatan
 Route::get('/get-staff-by-jawatan', [JawatankuasaController::class, 'getStaffByJawatan'])
@@ -180,14 +180,14 @@ Route::get('/get-staff-by-jawatan', [JawatankuasaController::class, 'getStaffByJ
 
 // API route untuk tambah peranan custom
 Route::post('/add-peranan', [JawatankuasaController::class, 'addPeranan'])
-    ->name('jawatankuasas.add-peranan');
+    ;
 
         // routes/web.php
-Route::get('/jawatankuasas/get-staff-by-jawatan', [JawatankuasaController::class, 'getStaffByJawatan'])->name('jawatankuasas.get-staff-by-jawatan');
+Route::get('/jawatankuasas/get-staff-by-jawatan', [JawatankuasaController::class, 'getStaffByJawatan']);
 
 // Add this route for the assign functionality
 Route::get('jawatankuasas/{jawatankuasa}/assign', [JawatankuasaController::class, 'assign'])
-    ->name('jawatankuasas.assign');
+    ;
 
 
     // ==============================================
@@ -343,7 +343,7 @@ Route::get('/administrations', function() {
     return view('administrations.index');
 })->name('administrations.index');
 
-Route::view('/faculties', 'faculties')->name('faculties.index');
+Route::view('/faculties', 'faculties');
 Route::view('/assignments', 'assignments')->name('assignments.index');
 
 // ==============================================
